@@ -1,0 +1,210 @@
+:root {
+  --primary: #00736E;
+  --secondary: #6A00C9;
+  --bg-dark: #252525;
+  --bg-card: #2f2f2f;
+  --bg-table: #333;
+  --text-light: #fff;
+  --text-muted: #ccc;
+}
+
+
+body {
+  background-color: var(--bg-dark) !important;
+  color: var(--text-light);
+  padding-top: 80px;
+  overflow-x: hidden;
+  font-family: "Segoe UI", sans-serif !important;
+}
+
+
+.navbar {
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-brand {
+  color: var(--text-light) !important;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+}
+
+.navbar-nav .nav-link {
+  font-weight: 700;
+  color: #cfcfcf !important;
+  transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #e0e0e0 !important;
+}
+
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+
+#sairModal .modal-content {
+  background-color: var(--bg-card);
+  border-radius: 20px;
+  border: none;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+}
+
+#sairModal .modal-header {
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  color: var(--text-light);
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+#sairModal .modal-body {
+  color: var(--text-light);
+  text-align: center;
+  font-size: 1.15rem;
+  padding: 2rem 1rem;
+}
+
+#sairModal .modal-footer {
+  justify-content: center;
+  gap: 1rem;
+}
+
+#sairModal .btn-secondary,
+#sairModal .btn-danger {
+  border: none;
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 8px 20px;
+}
+
+#sairModal .btn-secondary {
+  background: #999;
+}
+
+#sairModal .btn-secondary:hover {
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+}
+
+#sairModal .btn-danger {
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  color: var(--text-light);
+}
+
+#sairModal .btn-danger:hover {
+  opacity: 0.9;
+}
+
+
+.agenda-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  background-color: var(--bg-card);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.agenda-container h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.agenda-container p {
+  text-align: center;
+  color: var(--text-muted);
+}
+
+
+.agenda-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+  background: var(--bg-table);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.agenda-table th,
+.agenda-table td {
+  border: 1px solid #555;
+  padding: 10px;
+  text-align: center;
+}
+
+.agenda-table th {
+  background: #444;
+}
+
+
+.btn-agendar,
+.btn-card {
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  color: var(--text-light);
+  font-weight: 600;
+  border-radius: 10px;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-agendar {
+  display: block;
+  margin: 25px auto;
+  padding: 12px 30px;
+  border-radius: 12px;
+}
+
+.btn-card {
+  display: inline-block;
+  padding: 10px 20px;
+  text-decoration: none;
+}
+
+.btn-agendar:hover,
+.btn-card:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.card-reserva {
+  background: var(--bg-card);
+  border-radius: 15px;
+  padding: 25px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+  transition: 0.3s;
+}
+
+.card-reserva:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+}
+
+.card-reserva p {
+  color: var(--text-muted);
+}
+
+
+footer {
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  color: var(--text-light);
+  padding: 2rem 0;
+  text-align: center;
+  margin-top: 80px;
+}

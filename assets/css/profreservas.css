@@ -1,0 +1,205 @@
+body {
+  background-color: #252525 !important;
+  color: #fff;
+  font-family: "Segoe UI", sans-serif !important;
+  padding-top: 80px;
+}
+
+.navbar {
+  background: linear-gradient(90deg, #00736E, #6A00C9);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-brand {
+  color: #fff !important;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+}
+
+.navbar .logo {
+  width: 40px;
+  height: auto;
+}
+
+.navbar-nav .nav-link {
+  font-weight: 700;
+  color: #cfcfcf !important;
+  transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #e0e0e0 !important;
+}
+
+.navbar-nav .nav-link.active {
+  color: #ffffff !important;
+}
+
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+header {
+  text-align: center;
+  margin: 0;
+}
+
+header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.card {
+  border-radius: 12px;
+}
+
+.card h2,
+.card p {
+  color: #fff;
+}
+
+.bg-secondary .d-flex {
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.bg-secondary span {
+  display: block;
+  word-break: break-word;
+}
+
+.table-header-custom th {
+  background: linear-gradient(90deg, #00736E, #6A00C9);
+  color: #fff;
+  border: none;
+  font-weight: 600;
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+.table {
+  margin-bottom: 0;
+}
+
+footer {
+  width: 100%;
+}
+
+footer p {
+  margin: 0;
+}
+
+#sairModal .modal-content {
+  background-color: #2f2f2f;
+  border-radius: 20px;
+  border: none;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+}
+
+#sairModal .modal-header {
+  background: linear-gradient(90deg, #00736E, #6A00C9);
+  border-bottom: none;
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+#sairModal .modal-title {
+  margin: 0;
+}
+
+#sairModal .modal-body {
+  color: #fff;
+  text-align: center;
+  font-size: 1.15rem;
+  padding: 2rem 1rem;
+  line-height: 1.5;
+}
+
+#sairModal .modal-footer {
+  justify-content: center;
+  border-top: none;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+}
+
+#sairModal .btn-secondary {
+  background: #999;
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  padding: 8px 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+#sairModal .btn-secondary:hover {
+  background: linear-gradient(90deg, #00736E, #6A00C9);
+  color: #fff;
+}
+
+#sairModal .btn-danger {
+  background: linear-gradient(90deg, #00736E, #6A00C9);
+  color: #fff;
+  border: none;
+  font-weight: 700;
+  padding: 8px 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+#sairModal .btn-danger:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .navbar .logo {
+    width: 30px;
+  }
+
+  .navbar-nav {
+    text-align: center;
+  }
+
+  .navbar-nav .nav-link {
+    padding: 10px 0;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  .card {
+    padding: 15px;
+  }
+
+  .bg-secondary .d-flex {
+    flex-direction: column;
+    align-items: flex-start !important;
+  }
+
+  .bg-secondary.w-25 {
+    width: 60% !important;
+  }
+
+  .rounded-4 {
+    padding: 20px !important;
+  }
+
+  h2 {
+    font-size: 1.3rem;
+  }
+
+  p {
+    font-size: 0.9rem;
+  }
+}

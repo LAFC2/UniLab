@@ -1,0 +1,93 @@
+body {
+  background-color: #252525;
+  color: #fff;
+  padding-top: 80px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.navbar {
+  background: linear-gradient(90deg, #00736E, #6A00C9);
+}
+
+.logo {
+  width: 40px;
+}
+
+.sobre h1 {
+  font-size: 2.2rem;
+  font-weight: bold;
+}
+
+.sobre p {
+  color: #ccc;
+}
+
+.img-polaroid {
+  max-width: 400px;
+  width: 100%;
+  border-radius: 10px;
+}
+
+.dispositivos {
+  max-width: 400px;
+  width: 100%;
+}
+
+.recursos img {
+  max-width: 250px;
+  width: 100%;
+}
+
+.card-problema,
+.card-solucao {
+  padding: 20px;
+  border-radius: 15px;
+  font-size: 0.9rem;
+}
+
+.card-problema {
+  background: linear-gradient(180deg, #6A00C9, #9D4EDD);
+}
+
+.card-solucao {
+  background: linear-gradient(180deg, #00736E, #00b4d8);
+}
+
+.recursos ul {
+  list-style: none;
+  padding: 0;
+}
+
+.recursos li {
+  margin-bottom: 10px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.recursos li::before {
+  content: "➤";
+  position: absolute;
+  left: 0;
+  color: #9D4EDD;
+}
+
+footer {
+  margin-top: 80px;
+  background: linear-gradient(90deg, #00736E, #6A00C9);
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  h2 {
+    font-size: 1.3rem;
+  }
+
+  p {
+    font-size: 0.9rem;
+  }
+}
